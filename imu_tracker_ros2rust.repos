@@ -1,0 +1,5 @@
+repositories:
+  mult_msgs:
+    type: git
+    url: https://github.com/mikelikesrobots/mult_msgs.git
+    version: main

@@ -1,0 +1,16 @@
+<package format="3">
+  <name>imu_tracker_ros2rust</name>
+  <version>0.1.0</version>
+  <description>Basic package testing publishing, subscribing, and providing a service with a custom message type</description>
+  <maintainer email="mikelikesrobots@outlook.com">Mike Likes Robots</maintainer>
+  <license>MIT-0</license>
+
+  <depend>rclrs</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>mult_msgs</depend>
+
+  <export>
+    <build_type>ament_cargo</build_type>
+  </export>
+</package>
